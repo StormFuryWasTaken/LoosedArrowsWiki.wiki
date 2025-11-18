@@ -14,7 +14,7 @@
 
 ### External links
 
-* [Official VK group](https://vk.com/loosedarrowsofficial)
+* [Official VK group (RU)](https://vk.com/loosedarrowsofficial)
 
 ***
 
