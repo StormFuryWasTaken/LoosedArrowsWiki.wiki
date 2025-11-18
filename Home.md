@@ -18,4 +18,4 @@
 
 ***
 
-Note that the project is 100% community-based and is by no means affiliated with Sunborn, Darkwinter or any other developer or distributor of the original franchise.
+> Note that the project is 100% community-based and is by no means affiliated with Sunborn, Darkwinter or any other developer or distributor of the original franchise.
