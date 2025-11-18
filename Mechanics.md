@@ -14,7 +14,8 @@
 * Radar
 * Electronic warfare
 
-### Character
+### Characters
+* Classes
 * Modernizations
 * Skills
 * Progression
