@@ -4,7 +4,17 @@
 
 ***
 
-### Mechanics • Characters • Missions • Locations
+### Quick navigation
+* Mechanics
+* Characters
+* Missions
+* Locations
+
+***
+
+### External links
+
+* [Official VK group](https://vk.com/loosedarrowsofficial)
 
 ***
 
