@@ -2,6 +2,8 @@
 
 **Loosed Arrows** is a fan-made, co-op-PvE tactical FPS based on story, characters and locations of [Girls' Frontline](https://iopwiki.com/wiki/Girls%27_Frontline).
 
+As of now, the game is still in early development. This wiki is mainly aimed at the current members of the closed alpha test. All content described here does not represent the final quality of the project and may be subject to extensive changes.
+
 ***
 
 ### Quick navigation
