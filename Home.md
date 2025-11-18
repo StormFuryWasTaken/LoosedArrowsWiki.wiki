@@ -8,7 +8,7 @@ As of now, the game is still in early development. This wiki is mainly aimed at 
 
 ### Quick navigation
 * [Mechanics](https://github.com/StormFuryWasTaken/LoosedArrowsWiki/wiki/Mechanics)
-* Characters
+* [Characters](https://github.com/StormFuryWasTaken/LoosedArrowsWiki/wiki/Characters)
 * Enemies
 * Missions
 * Locations
