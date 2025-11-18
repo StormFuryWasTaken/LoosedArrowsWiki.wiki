@@ -2,4 +2,8 @@
 
 **Loosed Arrows** is a fan-made, co-op-PvE tactical FPS based on story, characters and locations of [Girls' Frontline](https://iopwiki.com/wiki/Girls%27_Frontline).
 
-Note that the project is 100% non-commercial and is by no means affiliated with Sunborn, Darkwinter or any other original GFL developers or distributors.
+Note that the project is 100% community-based and is by no means affiliated with Sunborn, Darkwinter or any other developer or distributor of the original franchise.
+
+***
+
+### Mechanics • Characters • Missions • Locations
