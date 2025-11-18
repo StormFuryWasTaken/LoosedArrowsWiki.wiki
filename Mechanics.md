@@ -1,0 +1,25 @@
+# Game mechanics
+
+**Loosed Arrows** implements multiple complex systems to create an immersive, multi-layered game experience.
+
+***
+
+### Combat
+* Weapons
+* Ballistics
+* Damage system
+* Ammo types
+* Radar
+* Electronic warfare
+
+### Character
+* Modernizations
+* Skills
+* Progression
+* Affection
+
+### Gameplay
+* Mission generation
+* Mission modifiers
+* Mission results
+
