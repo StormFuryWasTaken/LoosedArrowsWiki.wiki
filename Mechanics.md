@@ -1,5 +1,7 @@
 # Game mechanics
 
+>< [Home page](https://github.com/StormFuryWasTaken/LoosedArrowsWiki/wiki)
+
 **Loosed Arrows** implements multiple complex systems to create an immersive, multi-layered game experience.
 
 ***
