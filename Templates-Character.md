@@ -5,4 +5,3 @@
 {NAME} is a playable character in **Loosed Arrows**.
 
 ***
-
