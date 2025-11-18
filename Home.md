@@ -9,6 +9,7 @@ As of now, the game is still in early development. This wiki is mainly aimed at 
 ### Quick navigation
 * Mechanics
 * Characters
+* Enemies
 * Missions
 * Locations
 
